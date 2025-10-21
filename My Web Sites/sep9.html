@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!DOCTYPE html>
+<html>
+<head>
+    <title>Highlight Matching Item</title>
+    <style>
+        *{
+            background-color: aliceblue;
+        }
+        .highlight {
+            color:red;
+        }
+
+        li {
+            cursor: pointer;
+            padding: 5px;
+            margin: 3px 0;
+            background-color: #f0f0f0;
+            width: fit-content;
+        }
+    </style>
+</head>
+<body>
+
+    <h3>Fruit List:</h3>
+
+    <ul id="fruitList">
+        <li>banana</li>
+        <li>apple</li>
+        <li>peach</li>
+    </ul>
+
+    <br>
+
+    <input type="text" id="textInput" />
+
+    <button onclick="highlightMatch()">Highlight</button>
+
+    <script>
+        function highlightMatch() {
+            const input = document.getElementById("textInput").value.trim().toLowerCase();
+            const listItems = document.querySelectorAll("#fruitList li");
+
+            listItems.forEach(li => li.classList.remove("highlight"));
+
+            listItems.forEach(li => {
+                if (li.textContent.toLowerCase() === input) {
+                    li.classList.add("highlight");
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>

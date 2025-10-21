@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="activity.css">
+</head>
+<body>
+    <h1>guess the number</h1>
+    <input type="number" id="guessinput" placeholder="enter your guess">
+    <button id="checkBtn">check</button>
+    <p id="message"></p>
+
+
+
+    <script>
+        const secretNumber = Math.floor(Math.random()*20)+1;
+        let attempts = 0;
+
+        document.getElementById('checkBtn').onclick = function(){
+            const guess =Number(document.getElementById('guessinput').value);
+            const message = document.getElementById('message');
+            attempts++;
+
+            if(!guess){
+                message.textContent = 'enter a number';
+            }else if ( guess === secretNumber){
+                message.textContent = `yayy you guess it in ${attempts}attempts.`
+                message.style.color = 'green';
+
+
+            }else if (guess>secretNumber){
+                 message.textContent = 'too hgih! try again';
+                message.style.color = 'red';
+            }else {
+                 message.textContent = 'too low! try again';
+                message.style.color = 'red';
+            }
+        }
+
+
+
+    </script>
+</body>
+</html>

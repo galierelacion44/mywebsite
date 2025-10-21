@@ -1,0 +1,11 @@
+.highlight {
+            background-color: red;
+        }
+
+        li {
+            cursor: pointer;
+            padding: 5px;
+            margin: 3px 0;
+            background-color: #f0f0f0;
+            width: fit-content;
+        }

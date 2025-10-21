@@ -1,0 +1,11 @@
+body{
+    background-color:aqua ;
+    justify-items: center;
+}
+.div{
+    height: 100px;
+    width: 100px;
+    border: 10px;
+ background-color:black;
+    background-image:image("OIP.webp")
+}

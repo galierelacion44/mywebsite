@@ -1,0 +1,16 @@
+body{
+    background-color:aqua ;
+    justify-items: center;
+}
+button{
+    margin-left: 45%;
+    background-color:black;
+    color: white;
+    
+}
+.darkmode{
+    background-color: black;
+    color: white;
+}
+
+

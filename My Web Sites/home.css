@@ -1,0 +1,219 @@
+.top{
+    background-image: url(xhg7O9.gif);
+    color: white;
+    justify-items: center;
+    height: 50px;
+    justify-content: center;
+    margin-top: 0;
+    padding: 0px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border: 10px solid black;
+    border-width: 10px;
+    gap: 0;
+}
+
+    .section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 50px;
+     background-color: aqua;
+    }
+
+    .text {
+      max-width: 50%;
+    }
+
+    .text h1 {
+      font-size: 36px;
+      margin: 0 0 10px;
+    }
+    .text p {
+      font-size: 18px;
+      color: #555;
+    }
+
+    .image {
+      margin-left: 50px;
+    }
+
+    .image img {
+      width: 300px;
+      border-radius: 10px;
+    }
+
+#sidebar{
+width: 200px;
+background-color: #333;
+color: white;
+height: 100vh;
+position: fixed;
+left: -232.1px;
+top: 0;
+transition: 0.3s;
+padding: 20px;
+
+}
+#sidebar.show{
+    left: 0;
+}
+#sidebar ul{
+    list-style: none;
+    
+}
+#sidebar ul li{
+    padding: 5px;
+}
+.works{
+ background-color: red;
+ width: 700px;
+ height: 50px;
+justify-self: center;
+justify-items: center;
+color: white;
+}
+.parent2{
+  display: flex;
+  margin: 50px;
+  margin-left: 250px;
+ 
+  
+}
+.container5{
+   height: 450px;
+    width: 500px;
+     border-radius: 15px;
+     
+       text-align: center;
+       margin: 15px;
+        border:2px solid black ;
+         background-image: url(Capture4.PNG);
+         background-repeat: no-repeat;
+   
+   
+   
+ transition: transform 0.3s ease;
+      }
+.container4{
+   height: 450px;
+    width: 500px;
+     border-radius: 15px;
+     
+       text-align: center;
+       margin: 15px;
+        border:2px solid black ;
+         background-image: url(Capture3.PNG);
+         background-repeat: no-repeat;
+   
+   
+   
+ transition: transform 0.3s ease;
+}
+.container1{
+   height: 400px;
+    width: 400px;
+    margin: 15px;
+   margin-left:50   px ;
+    border-radius: 15px;
+    border: 10px solid black;
+    text-align: center;
+    background-image: url(Capture1.PNG);
+   
+   
+   
+ transition: transform 0.3s ease;
+  
+}
+.container2{
+    background-image: url(Capture.PNG);
+    height: 400px;
+    width: 400px;
+   margin: 15px;
+   margin-left:50   px ;
+    border-radius: 15px;
+    border: 10px solid black;
+    text-align: center;
+ transition: transform 0.3s ease;
+  
+}
+.container3{
+    background-image: url(Capture2.PNG);
+    height: 400px;
+    width: 400px;
+   margin: 15px;
+   margin-left:50   px ;
+    border-radius: 15px;
+    border: 10px solid black;
+    text-align: center;
+   justify-items: center;
+  transition: transform 0.3s ease;
+  
+}
+
+.container1:hover {
+ transform: scale(1.1);
+
+}
+.container2:hover {
+transform: scale(1.1);
+
+}
+.container3:hover {
+transform: scale(1.1);
+
+
+}
+.container4:hover {
+ transform: scale(1.1);
+
+}
+.container5:hover {
+transform: scale(1.1);
+
+}
+
+
+.parent
+{
+     display: flex;
+     margin: 100px;
+}
+button{
+    height: 50px;
+    width: 100px;
+   background-color: blanchedalmond;
+}
+.contact-logo {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.contact-logo img {
+  width: 40px;   /* Adjust size as needed */
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.social-logos {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.social-logos a {
+  display: inline-block;
+  margin: 0 5px;
+}
+
+.social-logos img {
+  width: 30px;
+  height: auto;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.social-logos img:hover {
+  transform: scale(1.2);
+}
